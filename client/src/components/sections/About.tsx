@@ -1,7 +1,11 @@
 "use client";
 
 import { motion } from "motion/react";
-import { Code2, BrainCircuit, ShieldCheck } from "lucide-react";
+import {
+  Code2,
+  BrainCircuit,
+  ShieldCheck,
+} from "lucide-react";
 
 const focusAreas = [
   {
@@ -9,17 +13,17 @@ const focusAreas = [
     number: "01",
     title: "Backend Engineering",
     description:
-      "Building REST APIs, authentication workflows, database-driven applications and backend services.",
-    tools: "NODE.JS · EXPRESS · POSTGRESQL · MONGODB",
+      "Developing backend-driven applications, RESTful APIs, authentication workflows and database-driven services.",
+    tools: "NODE.JS · EXPRESS.JS · MONGODB · POSTGRESQL",
     accent: "#26547C",
   },
   {
     icon: BrainCircuit,
     number: "02",
-    title: "Generative AI",
+    title: "Generative AI & Integration",
     description:
-      "Experimenting with LLM integrations, prompt engineering and practical AI-powered workflows.",
-    tools: "GEMINI · GROQ · LLM INTEGRATION",
+      "Integrating LLM APIs into applications through prompt engineering, AI-powered workflows and practical use cases.",
+    tools: "GOOGLE GEMINI · GROQ · LLM INTEGRATION",
     accent: "#EB1E4E",
   },
   {
@@ -27,8 +31,8 @@ const focusAreas = [
     number: "03",
     title: "Software Quality",
     description:
-      "Exploring test automation, functional testing and performance testing to make software more reliable.",
-    tools: "SELENIUM · AUTOMATION · TESTING",
+      "Building reliable applications through functional testing, test automation and performance-focused validation.",
+    tools: "SELENIUM · TEST AUTOMATION · FUNCTIONAL TESTING",
     accent: "#06EFB1",
   },
 ];
@@ -105,7 +109,7 @@ export default function About() {
             variants={reveal}
             className="text-lg leading-8 text-[#F5F1E9]"
           >
-            I&apos;m Piyush Bachani, an aspiring Software Engineer and BCA
+            I&apos;m Piyush Bachani, a Software Engineer and BCA
             (Hons.) Software Product Engineering student at RV University.
           </motion.p>
 
@@ -113,20 +117,21 @@ export default function About() {
             variants={reveal}
             className="mt-5 text-sm leading-8 text-[#A6A8B2] sm:text-base"
           >
-            My primary focus is Backend Engineering and Data Systems. I enjoy
-            building REST APIs, working with databases, implementing
-            authentication and developing full-stack applications.
+            My primary focus is Backend Engineering and System Integration.
+            I build backend-driven applications using Node.js, Express.js
+            and MongoDB, with experience designing RESTful APIs,
+            implementing JWT-based authentication and developing
+            database-driven workflows.
           </motion.p>
 
           <motion.p
             variants={reveal}
             className="mt-5 text-sm leading-8 text-[#A6A8B2] sm:text-base"
           >
-            I&apos;m also exploring Generative AI, using Google Gemini and
-            Groq APIs to build LLM-powered applications. Alongside
-            development, I&apos;m interested in Software Quality Engineering
-            and making applications more reliable through testing and
-            automation.
+            I also work with Generative AI, integrating services such as
+            Google Gemini into applications to build useful AI-powered
+            features. I'm interested in software quality, reliable
+            application design and solving practical engineering problems.
           </motion.p>
 
           {/* Developer Note */}
@@ -147,8 +152,9 @@ export default function About() {
 
             <div className="p-5">
               <p className="text-sm leading-7 text-[#A6A8B2]">
-                I enjoy solving engineering problems, learning new
-                technologies and building products that are genuinely useful.
+                I enjoy turning everyday problems into practical software
+                solutions, learning new technologies and building products
+                that are genuinely useful.
               </p>
 
               <p className="mt-4 font-mono text-[10px] leading-6 text-[#06EFB1]">

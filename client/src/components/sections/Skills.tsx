@@ -1,3 +1,4 @@
+
 import {
   Server,
   Database,
@@ -5,37 +6,57 @@ import {
   BrainCircuit,
   TestTube2,
   PanelsTopLeft,
+  Wrench,
 } from "lucide-react";
 
 const skillGroups = [
   {
     icon: Server,
     title: "Backend & APIs",
-    description: "Building server-side applications and services.",
-    skills: ["Node.js", "Express.js", "REST APIs"],
+    description: "Building server-side applications, APIs and services.",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "JWT Authentication",
+      "OAuth",
+      "CRUD Operations",
+      "API Integration",
+    ],
     accent: "#26547C",
   },
   {
     icon: Database,
     title: "Databases",
-    description: "Data modeling, querying and persistence.",
-    skills: ["PostgreSQL", "MongoDB", "SQL"],
+    description: "Data modeling, querying and database management.",
+    skills: [
+      "MongoDB",
+      "PostgreSQL",
+      "SQL",
+      "Database Design",
+      "SQL Queries",
+    ],
     accent: "#06EFB1",
   },
   {
     icon: Braces,
-    title: "Programming",
-    description: "Languages used for development and problem solving.",
-    skills: ["Python", "JavaScript", "TypeScript", "Java"],
+    title: "Programming Languages",
+    description: "Languages used for software development and problem solving.",
+    skills: [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "C++",
+    ],
     accent: "#FFB60A",
   },
   {
     icon: BrainCircuit,
     title: "Generative AI",
-    description: "Integrating language models into applications.",
+    description: "Integrating language models into practical applications.",
     skills: [
       "Google Gemini API",
-      "Groq API",
       "LLM Integration",
       "Prompt Engineering",
     ],
@@ -44,7 +65,7 @@ const skillGroups = [
   {
     icon: TestTube2,
     title: "Software Quality",
-    description: "Testing application behavior and reliability.",
+    description: "Testing application behavior, functionality and reliability.",
     skills: [
       "Selenium",
       "Functional Testing",
@@ -57,9 +78,26 @@ const skillGroups = [
   {
     icon: PanelsTopLeft,
     title: "Frontend",
-    description: "Building user interfaces and web experiences.",
-    skills: ["React.js", "Next.js", "HTML", "CSS", "Tailwind CSS"],
+    description: "Building responsive user interfaces and web experiences.",
+    skills: [
+      "React.js",
+      "Vite",
+      "HTML5",
+      "CSS3",
+    ],
     accent: "#26547C",
+  },
+  {
+    icon: Wrench,
+    title: "Developer Tools",
+    description: "Tools and services used to build and manage applications.",
+    skills: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Cloudinary",
+    ],
+    accent: "#06EFB1",
   },
 ];
 
@@ -81,8 +119,8 @@ export default function Skills() {
         </h2>
 
         <p className="mt-3 max-w-xl text-sm leading-7 text-[#A6A8B2] sm:text-base">
-          Technologies I use, experiment with and continue to improve my
-          skills in.
+          Technologies I use to build applications, solve problems and
+          explore new possibilities in software engineering.
         </p>
       </div>
 
@@ -108,7 +146,7 @@ export default function Skills() {
                 </div>
 
                 <span className="font-mono text-xs text-[#686D79]">
-                  MODULE_0{index + 1}
+                  MODULE_{String(index + 1).padStart(2, "0")}
                 </span>
               </div>
 

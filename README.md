@@ -4,7 +4,7 @@
 
 A personal portfolio built to showcase my projects, technical skills, engineering interests, and developer journey. Designed with a dark terminal-inspired aesthetic, subtle animations, and a few developer memes.
 
-**Live Portfolio:** [Add your deployed URL here]
+**Live Portfolio:** https://piyush-exe.vercel.app/
 
 ---
 

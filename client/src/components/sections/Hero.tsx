@@ -10,8 +10,9 @@ import { motion } from "motion/react";
 import Terminal from "@/components/ui/Terminal";
 
 const roles = [
+  "Software Engineer",
   "Backend Engineer",
-  "Generative AI Enthusiast",
+  "AI Application Developer",
 ];
 
 const containerVariants = {
@@ -129,15 +130,20 @@ export default function Hero() {
         >
           <span className="h-1.5 w-1.5 rounded-full bg-[#FFB60A]" />
 
-          <p className="text-sm font-semibold text-[#F5F1E9] sm:text-base">
-            {displayedRole || roles[0]}
-            <span className="ml-0.5 inline-block h-4 w-[2px] translate-y-0.5 animate-pulse bg-[#06EFB1]" />
+          <p
+            className="text-sm font-semibold text-[#F5F1E9] sm:text-base"
+            aria-label={roles[roleIndex]}
+          >
+            <span aria-hidden="true">
+              {displayedRole || roles[0]}
+              <span className="ml-0.5 inline-block h-4 w-[2px] translate-y-0.5 animate-pulse bg-[#06EFB1]" />
+            </span>
           </p>
 
           <span className="text-[#343741]">/</span>
 
           <p className="text-sm font-semibold text-[#A6A8B2] sm:text-base">
-            Software Engineering
+            Backend Engineering & AI
           </p>
         </motion.div>
 
@@ -146,8 +152,10 @@ export default function Hero() {
           variants={itemVariants}
           className="mt-5 max-w-lg text-sm leading-7 text-[#A6A8B2] sm:text-base sm:leading-8"
         >
-          I build backend systems, experiment with AI, and occasionally
-          convince myself that fixing one bug won&apos;t create three more.
+          I build backend-driven applications, design RESTful APIs,
+          work with databases, and integrate AI into practical
+          software solutions. Currently exploring better ways to
+          make software useful, reliable, and occasionally bug-free.
         </motion.p>
 
         {/* Actions */}
